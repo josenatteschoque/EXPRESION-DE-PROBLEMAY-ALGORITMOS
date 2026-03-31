@@ -1,0 +1,53 @@
+Algoritmo NATURALES 
+	DEFINIR A,B,C,D COMO ENTERO
+	ESCRIBIR"INGRESA 4 NUMEROS NATURALES"
+	LEER A
+	MIENTRAS A < 1
+			ESCRIBIR"INGRESE OTRO NUMERO"
+			LEER A    
+	FinMientras
+		
+	LEER B 
+	MIENTRAS B < 1
+			ESCRIBIR"INGRESE OTRO NUMERO"
+			LEER B
+	FinMientras
+		
+	LEER C 
+	MIENTRAS C < 1
+			ESCRIBIR"INGRESE OTRO NUMERO"
+			LEER C
+	FinMientras
+		
+	LEER D
+	MIENTRAS D < 1
+			ESCRIBIR"INGRESE OTRO NUMERO"
+			LEER D
+	FinMientras
+		
+	Si A = B Entonces
+		ESCRIBIR A "ES REPETIDA"
+	SiNo
+		SI B = C ENTONCES 
+			ESCRIBIR B "ES REPETIDA"
+		SINO 	
+			SI C = D ENTONCES 
+				ESCRIBIR C "ES REPETIDA"
+				
+				SINO 
+				SI C = A ENTONCES 
+					ESCRIBIR C "ES REPETIDA"
+					SINO 
+					SI D = B ENTONCES 
+						ESCRIBIR D "ES REPETIDA"
+					SINO 
+						si A = D ENTONCES 
+							ESCRIBIR A "ES REPETIDA"
+						FinSi
+					FinSi 
+				FinSi
+			FinSi
+		FinSi
+	FINSI 
+   
+FinAlgoritmo
